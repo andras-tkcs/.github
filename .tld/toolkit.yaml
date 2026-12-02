@@ -1,0 +1,12 @@
+tld:
+  version: ">=2.0,<3"
+  extends: andras-tkcs/.github/tld/profile-base.yaml@bc88b9f442b2d2d7358779907453a8d8dc0f36e9  # v1
+project:
+  name: andras-tkcs .github
+git:
+  main_branch: main
+verify:
+  fast:
+    - git diff --check origin/main...HEAD
+  dod:
+    - git diff --check origin/main...HEAD
